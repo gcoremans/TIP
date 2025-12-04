@@ -9,10 +9,10 @@ main() {
                 assert 1000 > x;
                 x = x + 1;
             } else {
-                x = 0;
+                x = 1;
             }
         } else {
-            x = 0;
+            x = 1;
         }
         i = input;
     }
